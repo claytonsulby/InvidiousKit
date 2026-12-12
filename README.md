@@ -111,3 +111,11 @@ invidious.getSearchResults(searchQuery: "never gonna give you up", sortedBy: .re
 
 
 
+
+## Status
+
+Kept in the December 2026 repo cleanup, alongside [swift-indubitubely](https://github.com/claytonsulby/swift-indubitubely), the Invidious app it serves.
+
+## Claude rules
+
+`.claude/settings.json` turns on the `workspace-standards` and `anything-apps` plugins from [claude-plugins](https://github.com/claytonsulby/claude-plugins), so Claude Code follows the same workspace rules here as in the other repos.
